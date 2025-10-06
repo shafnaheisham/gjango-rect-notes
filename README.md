@@ -1,0 +1,1 @@
+# gjango-rect-notes
